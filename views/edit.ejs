@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h1> Edit your Post</h1>
+  <h2> Post id <%= post.id %> </h2>
+<form action="/edit/<%= post.id %>" method="POST">
+  <p><label for="w3review">Add to the blog!</label></p>
+ <label for="post-title">Edit Title </label>
+  <input type="text" id="post-title" name="post-title" ><br></br>
+  <textarea id="post-content" name="post-content" rows="4" cols="50">Enter content... </textarea>
+  <input type="submit" value="Submit">
+  </form>
+</body>
+</html>
